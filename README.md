@@ -15,7 +15,7 @@ A [Claude Code](https://claude.com/claude-code) skill that builds a dense, exam-
    4. diagrams and extras while space remains
 4. **Checks the fit** after every pass: page count, column fill, and formulas that overflow their column or table cell (Typst doesn't warn about these). If it's over, it cuts the least valuable material first and asks you about judgement calls.
 
-The layout is landscape A4, 4 columns, dark section bars and bold maths. See [`example/mlsys-cheatsheet.pdf`](example/mlsys-cheatsheet.pdf) for a finished sheet from a Machine Learning Systems course.
+The layout is landscape A4, 4 columns, dark section bars and bold maths, from a Typst template by Aidan P. See [`example/mlsys-cheatsheet.pdf`](example/mlsys-cheatsheet.pdf) for a finished sheet from a Machine Learning Systems course.
 
 ## Install
 
@@ -52,6 +52,10 @@ skills/make-cheatsheet/
     └── check_cheatsheet.py      compiles, checks fit and overflows, renders previews
 example/                         a finished sheet (.typ, .pdf)
 ```
+
+## Credits
+
+The Typst cheat sheet template is by Aidan P.
 
 ## Licence
 

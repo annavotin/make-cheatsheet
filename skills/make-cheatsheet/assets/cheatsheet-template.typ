@@ -1,5 +1,5 @@
 // {{TITLE}} — cheat sheet
-// Set up by the make-cheatsheet skill. Landscape A4, 4 columns, dark section bars,
+// Typst template by Aidan P. Set up by the make-cheatsheet skill. Landscape A4, 4 columns, dark section bars,
 // grey subsection bars, bold maths, New Computer Modern.
 // Inside each subsection, content runs in priority order: formulas, then definitions, then examples.
 // Each subsection ends with a `// end:<slug>` marker; later passes add content just above it.
